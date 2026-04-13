@@ -1,0 +1,5 @@
+
+DROP TABLE TestTable;CREATE TABLE TestTable (
+    Id   INT PRIMARY KEY IDENTITY(1,1),
+    Name NVARCHAR(50) NOT NULL
+);
